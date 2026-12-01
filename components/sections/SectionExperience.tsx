@@ -4,7 +4,7 @@ import { TimelineRail } from "@/components/ui/TimelineRail";
 /* Facts only. Company links are left out until confirmed. TODO(sanjeev): company URLs. */
 const EXP = [
   {
-    when: "Feb 2026 to Sep 2026",
+    when: "Feb 2026 to Dec 2026",
     company: "Kanini Software Solutions",
     role: "Product Development Intern",
     points: [

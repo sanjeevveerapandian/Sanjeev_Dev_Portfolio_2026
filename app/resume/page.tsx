@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 /* Every line below traces to the verified facts. */
 const JOBS = [
   {
-    co: "Kanini Software Solutions", role: "Product Development Intern", when: "Feb 2026 to Sep 2026",
+    co: "Kanini Software Solutions", role: "Product Development Intern", when: "Feb 2026 to Dec 2026",
     pts: [
       "Built and maintained 10+ REST endpoints in ASP.NET Core (C#) with EF Core, LINQ and stored procedures on MS SQL Server. Validated with Postman.",
       "Refactored legacy service layers to Clean Architecture, SOLID and dependency injection.",
